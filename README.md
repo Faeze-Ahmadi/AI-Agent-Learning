@@ -214,3 +214,4 @@ The goal is to evaluate the trade-offs between different agent architectures in 
 - Explicit workflow orchestration using LangGraph.
 - Comparing agent architectures and their cost-performance trade-offs.
 
+**Files added or updated:** `src/basic_agent/mcp_server.py`, `test_mcp.py`, `pyproject.toml`, and `uv.lock`.
